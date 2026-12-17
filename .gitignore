@@ -1,7 +1,7 @@
 # Data: only the two dataset files are tracked
 data/*
-!data/all_data_final.csv
-!data/extras.csv
+!data/all_data.csv
+!data/reduced_data.csv
 
 # Cache
 cache/
