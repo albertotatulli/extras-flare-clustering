@@ -51,11 +51,11 @@ $$
 \Sigma = \frac{1}{n-1} Z^\top Z = W \Lambda W^\top, \qquad T = Z W,
 $$
 
-where the columns $w_k$ of $W$ are the loading vectors, $\Lambda = \mathrm{diag}(\lambda_1 \ge \lambda_2 \ge \dots)$ and $T$ are the PC scores. This project chooses the minimum number of components $k^*$ to be the smallest integer achieving at least 80% of the variance:
+where the columns $w_k$ of $W$ are the loading vectors, $\Lambda = \mathrm{diag}(\lambda_1 \ge \lambda_2 \ge \dots)$ and $T$ contains the PC scores. This project chooses the minimum number of components $k^\ast$ as the smallest integer achieving at least 80% of the variance:
 
-$$
+```math
 k^\ast = \min \left\{ k \;:\; \frac{\sum_{i=1}^{k} \lambda_i}{\sum_{i} \lambda_i} \ge 0.8 \right\} = 22.
-$$
+```
 
 <p align="center"><img src="figures/pca_scree.png" width="600"></p>
 
